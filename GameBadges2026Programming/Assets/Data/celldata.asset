@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cfc0ade8d175a340a5cde65680a70ea, type: 3}
+  m_Name: celldata
+  m_EditorClassIdentifier: Assembly-CSharp::CellData
+  m_wallPieces:
+  - {fileID: 2100311326373204832, guid: 7b376314ea69f4d41a4620024f8f91c9, type: 3}
+  m_roomPieces:
+  - {fileID: 2485605735652025516, guid: 7f03642bd0170e84ab93381cc5b0e618, type: 3}
+  m_exitPieces: []
+  m_Key: {fileID: 8691565923773694809, guid: 163501ddeb42525479582488202b44f4, type: 3}

@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 
 
-//////////// -Drunkard Walk Algorithm- /////////////////
+//////////// -*-Drunkard Walk Algorithm-*- \\\\\\\\\\\\\\\\
 /*
-- This is an algorith that creates a grid with cells (m_cells) that have a boolean value. Empty value can be thought as solid for or "wall"
+- This is an algorithm that creates a grid with cells (m_cells) that have a boolean value. Empty value can be thought as solid for or "wall"
 - We define walkers to this grid (m_walkers) that start moving on the grid.
 - In each iteration, walkers move one step in one of four cardinal directions changing the boolean value of the new cell. New values can be thought as "floors"
 - Walkers stop movement after they have run through the desired amount of iterations (m_iterations)
